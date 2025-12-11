@@ -1,0 +1,5 @@
+{
+  "name": "E-Fornecedor Monitor",
+  "description": "Dashboard para monitoramento de cargas ativas com destaque para novas entradas e filtros avançados.",
+  "requestFramePermissions": []
+}

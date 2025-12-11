@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Fornecedor Monitor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              moss: {
+                50: '#f4fcf5',
+                100: '#eefae8',
+                200: '#dcfce7',
+                300: '#bbf7d0',
+                400: '#86efac',
+                500: '#4ade80',
+                600: '#22c55e',
+                700: '#3f6212', // Moss green vibes
+                800: '#365314', // Dark moss
+                900: '#1a2e05', // Deep moss
+                950: '#0d1602',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar for dark theme */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1c1917; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #44403c; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #57534e; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.557.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-stone-950 text-stone-200 antialiased selection:bg-moss-700 selection:text-white">
+    <div id="root"></div>
+  </body>
+</html>
